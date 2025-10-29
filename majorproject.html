@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DEV TOURS AND TRAVELS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        /* Global Reset and Body Style */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6; /* Light background */
+            color: #333;
+        }
+
+        /* Heading Style */
+        h2 {
+            text-align: center;
+            color: #007bff; /* Primary blue color */
+            font-size: 36px;
+            padding: 20px 0;
+            margin-bottom: 5px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 24px;
+            color: #555;
+            margin-top: 0;
+        }
+
+        p {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+            line-height: 1.6;
+        }
+
+        /* Container for the main image slider */
+        .container {
+            position: relative;
+            max-width: 900px;
+            margin: auto;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Main Slides - Hidden by default */
+        .mySlides {
+            display: none;
+        }
+
+        /* Image Styling */
+        .container img {
+            vertical-align: middle;
+            width: 100%;
+            height: auto;
+            max-height: 500px; /* Limit the max height of the main image */
+            object-fit: cover;
+        }
+
+        /* Next & previous buttons */
+        .prev, .next {
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            width: auto;
+            padding: 18px;
+            margin-top: -30px;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            transition: 0.6s ease;
+            border-radius: 0 4px 4px 0;
+            user-select: none;
+            background-color: rgba(0, 0, 0, 0.4);
+            z-index: 10;
+        }
+
+        /* Position the "next button" to the right */
+        .next {
+            right: 0;
+            border-radius: 4px 0 0 4px;
+        }
+
+        /* On hover, add a darker background color */
+        .prev:hover, .next:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+
+        /* Number text (1/6 etc) */
+        .numbertext {
+            color: #ffffff;
+            font-size: 14px;
+            padding: 8px 12px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-bottom-right-radius: 4px;
+        }
+
+        /* Image text container */
+        .caption-container {
+            text-align: center;
+            background-color: #222;
+            padding: 10px 16px;
+            color: white;
+            font-size: 16px;
+            min-height: 40px; /* Ensure caption space is visible */
+        }
+
+        /* Clearfix for rows of columns */
+        .row::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* Six columns side by side for thumbnails */
+        .column {
+            float: left;
+            width: 16.66%; /* 100% / 6 columns */
+            padding: 5px;
+            box-sizing: border-box;
+        }
+
+        /* The thumbnails */
+        .demo {
+            opacity: 0.6;
+            transition: opacity 0.3s ease;
+            cursor: pointer;
+            border-radius: 4px;
+            height: 80px; /* Fixed height for consistent thumbnails */
+            object-fit: cover;
+            width: 100%;
+        }
+
+        /* Active thumbnail and hover effect */
+        .active, .demo:hover {
+            opacity: 1;
+            border: 2px solid #007bff; /* Highlight active thumbnail */
+        }
+
+        /* Button Styling */
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+            background-color: #28a745; /* Green button color */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+            outline: none;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+    <center>
+        <h2>DEV TOURS AND TRAVELS</h2>
+    </center>
+    <hr>
+    <h1>ABOUT US</h1>
+    <p>Our mission is to be the leading and most trustworthy travel management company that sets the standard for professionalism, reliability, and transparency to its customers.</p>
+
+    <div class="container">
+        <div class="mySlides">
+            <div class="numbertext">1 / 6</div>
+            <img src="https://www.clubmahindra.com/blog/media/section_images/visit-in-u-b6fa5a61e8c38c7.jpg" style="width:100%" alt="Uttarakhand">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">2 / 6</div>
+            <img src="https://travelogyindia.b-cdn.net/blog/wp-content/uploads/2014/02/delhi.jpg" style="width:100%" alt="Delhi">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">3 / 6</div>
+            <img src="https://www.holidify.com/images/bgImages/INDIA.jpg" style="width:100%" alt="Aagra">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">4 / 6</div>
+            <img src="https://cdn-ijnhp.nitrocdn.com/pywIAllcUPgoWDXtkiXtBgvTOSromKIg/assets/images/optimized/rev-5794eaa/www.jaypeehotels.com/blog/wp-content/uploads/2022/11/Mussoorie.jpg" style="width:100%" alt="Mussoorie">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">5 / 6</div>
+            <img src="https://www.naturetravelagency.com/uploads/1698921375Nainital%20tour%20place.jpg" style="width:100%" alt="Nainital">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">6 / 6</div>
+            <img src="https://images.travelandleisureasia.com/wp-content/uploads/sites/3/2025/03/18121124/places-to-visit-near-nainital-bhimtal-fi.jpeg?tr=w-1200,q-60" style="width:100%" alt="Nainital Lake">
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+        <div class="caption-container">
+            <p id="caption">Uttarakhand</p>
+        </div>
+
+        <div class="row">
+            <div class="column">
+                <img class="demo cursor" src="https://www.clubmahindra.com/blog/media/section_images/visit-in-u-b6fa5a61e8c38c7.jpg" onclick="currentSlide(1)" alt="Uttarakhand">
+            </div>
+            <div class="column">
+                <img class="demo cursor" src="https://travelogyindia.b-cdn.net/blog/wp-content/uploads/2014/02/delhi.jpg" onclick="currentSlide(2)" alt="Delhi">
+            </div>
+            <div class="column">
+                <img class="demo cursor" src="https://www.holidify.com/images/bgImages/INDIA.jpg" onclick="currentSlide(3)" alt="Aagra">
+            </div>
+            <div class="column">
+                <img class="demo cursor" src="https://cdn-ijnhp.nitrocdn.com/pywIAllcUPgoWDXtkiXtBgvTOSromKIg/assets/images/optimized/rev-5794eaa/www.jaypeehotels.com/blog/wp-content/uploads/2022/11/Mussoorie.jpg" onclick="currentSlide(4)" alt="Mussoorie">
+            </div>
+            <div class="column">
+                <img class="demo cursor" src="https://www.naturetravelagency.com/uploads/1698921375Nainital%20tour%20place.jpg" onclick="currentSlide(5)" alt="Nainital">
+            </div>
+            <div class="column">
+                <img class="demo cursor" src="https://images.travelandleisureasia.com/wp-content/uploads/sites/3/2025/03/18121124/places-to-visit-near-nainital-bhimtal-fi.jpeg?tr=w-1200,q-60" onclick="currentSlide(6)" alt="Nainital Lake">
+            </div>
+        </div>
+    </div>
+
+    <center>
+        <button onclick="console.log('Next Page Action Fired')">Explore Tours</button>
+    </center>
+
+    <script>
+        var slideIndex = 1
+        showSlides(slideIndex)
+        // Next/previous controls
+        function plusSlides(n) {
+            showSlides(slideIndex += n);
+        }
+
+        // Thumbnail image controls
+        function currentSlide(n) {
+            showSlides(slideIndex = n);
+        }
+        function showSlides(n){
+           let slides = document.getElementsByClassName("mySlides");
+            let dots = document.getElementsByClassName("demo");
+            let captionText = document.getElementById("caption");
+
+            if (n > slides.length) { slideIndex = 1 }
+            if (n < 1) { slideIndex = slides.length }
+
+            // Hide all slides
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            // Remove active class from all dots
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+                
+            }
+        
+
+            // Show the current slide and highlight the active dot
+            slides[slideIndex - 1].style.display = "block";
+            dots[slideIndex - 1].className += " active";
+            captionText.innerHTML = dots[slideIndex - 1].alt;
+
+            
+        }
+    </script>
+</body>
+</html>
